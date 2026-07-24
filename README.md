@@ -1,0 +1,2 @@
+# odm-laptop
+lokal pride
